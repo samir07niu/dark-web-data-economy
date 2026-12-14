@@ -32,5 +32,6 @@ Hindi + English. 20 chapters — aam bhasha me samjhaya gaya: aapka data kahan b
 | 17 | Check Yourself, in One Minute / खुद चेक करो, एक मिनट में | [PDF](chapters/ch17.pdf) | [PDF](chapters-en/ch17.pdf) |
 | 18 | Remove Your Name From the Internet / अपना नाम इंटरनेट से हटाओ | [PDF](chapters/ch18.pdf) | [PDF](chapters-en/ch18.pdf) |
 | 19 | Your Digital Wall / आपकी डिजिटल दीवार | [PDF](chapters/ch19.pdf) | [PDF](chapters-en/ch19.pdf) |
+| 20 | When Thieves Got AI / जब चोरों को मिल गया एआई | [PDF](chapters/ch20.pdf) | [PDF](chapters-en/ch20.pdf) |
 
-Chapter 20 — final chapter, 13 Dec 2026 ko aayega.
+Front matter (title, promise, contents): [Hindi PDF](chapters/front.pdf) · [English PDF](chapters-en/front.pdf)
